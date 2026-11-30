@@ -1,6 +1,6 @@
-# Simple Todo App
+#  Nava Todo App
 
-A beginner-friendly todo list built with plain HTML, CSS and JavaScript. No frameworks, no build step.
+A beginner-friendly todo list built with plain HTML, CSS and JavaScript.
 
 ## Features
 - Add and delete tasks
