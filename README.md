@@ -10,7 +10,6 @@ A beginner-friendly todo list built with plain HTML, CSS and JavaScript.
 
 ## Run it
 Open `index.html` in your browser. That's it.
-
 ## Project structure
 ```
 todo-app/
