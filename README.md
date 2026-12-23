@@ -6,7 +6,7 @@ A beginner-friendly todo list built with plain HTML, CSS and JavaScript.
 - Add and delete tasks.
 - Mark tasks as done.
 - Filter: All / Active / Done.
-- Tasks are saved in the browser (localStorage)
+- Tasks are saved in the browser (localStorage).
 
 ## Run it
 Open `index.html` in your browser. That's it.
