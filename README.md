@@ -4,7 +4,7 @@ A beginner-friendly todo list built with plain HTML, CSS and JavaScript.
 
 ## Features
 - Add and delete tasks
-- Mark tasks as done
+- Mark tasks as done.
 - Filter: All / Active / Done
 - Tasks are saved in the browser (localStorage)
 
