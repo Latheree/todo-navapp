@@ -24,4 +24,4 @@ todo-app/
 - Add due dates
 - Add a "Clear completed" button
 - This was Easy
-- Use Buttons.
+- Use Buttons
